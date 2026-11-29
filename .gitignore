@@ -1,0 +1,9 @@
+# סודות: לעולם לא עולים ל-git
+.env
+.env.local
+.env*.local
+
+# Vercel ומערכת
+.vercel
+.DS_Store
+node_modules
